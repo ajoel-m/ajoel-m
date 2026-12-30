@@ -67,14 +67,10 @@
 
 | Project / Proyecto | Description / Descripción |
 | :--- | :--- |
-| **[hackcis-project](https://github.com/ajoel-m/hackcis-project)** | Ruta Vocacional
-— AI Educational & Financial Advisor / *Orientador Educativo y Financiero IA* |
-| **[inside_lab](https://github.com/ajoel-m/inside_lab)** | Basic cybersecurity lab
-built for hands-on learning / *Laboratorio básico de ciberseguridad para práctica* |
-| **[erp-colegio](https://github.com/ajoel-m/erp-colegio)** | School ERP management
-system / *Sistema de gestión ERP escolar* |
-| **[senda-frontend](https://github.com/ajoel-m/senda-frontend)** | Frontend
-application for Senda / *Aplicación frontend para Senda* |
+| **[hackcis-project](https://github.com/ajoel-m/hackcis-project)** | Ruta Vocacional — AI Educational & Financial Advisor / *Orientador Educativo y Financiero IA* |
+| **[inside_lab](https://github.com/ajoel-m/inside_lab)** | Basic cybersecurity lab built for hands-on learning / *Laboratorio básico de ciberseguridad para práctica* |
+| **[erp-colegio](https://github.com/ajoel-m/erp-colegio)** | School ERP management system / *Sistema de gestión ERP escolar* |
+| **[senda-frontend](https://github.com/ajoel-m/senda-frontend)** | Frontend application for Senda / *Aplicación frontend para Senda* |
 
 ---
 <!--
